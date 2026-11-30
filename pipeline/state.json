@@ -160,34 +160,11 @@
       "definitionRevision": "076da3c6b8a9f00387e871cb8c6351b3797f22e5ebb7ff0f4ae34fe0e9025bfb",
       "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
       "generation": "44cd0168-52ac-4af6-871c-461fb8c01993",
-      "lifecycle": "deleting",
+      "lifecycle": "deleted",
       "control": {
         "mode": "auto",
-        "revision": "6973060a-eb46-4b97-94cb-54f030df9d88",
+        "revision": "d867cd61-aaac-4447-b8db-269e24354c2d",
         "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921"
-      },
-      "successfulInput": {
-        "toolSha256": "1264361b5f8868c8768f7555d3e77e20118bf503c41ac08bb290a0d99056aa3a",
-        "buildToolsSha256": "de94b52e0134862bda6f021e103444eb601768188caa829447bb44996f6600c3",
-        "validationPolicy": "native-compile-load-v1",
-        "nativeBuildId": "c9d0962981a108a823bebf3bd305e2082e0a73c69d946bf5849e9733d12893a3",
-        "candidateId": "e63f1430-f845-4f6b-89a2-74ce573fdf55",
-        "buildId": "7f21fca61052f1f1eabc9455eb5e0830551b6743d21a1c6893b842c5da6b6a13",
-        "source": {
-          "kind": "github-commit",
-          "repository": "gaoyifan/china-operator-ip",
-          "branch": "ip-lists",
-          "commit": "a1214434b6211eca49508ef42989daaa83fa5436",
-          "file": {
-            "path": "china46.txt",
-            "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/a1214434b6211eca49508ef42989daaa83fa5436/china46.txt"
-          },
-          "inputSha256": "056a9a7d26c1434c4cabf5248535d8999f0564e7f16f75553fddcecdad9942c5",
-          "inputBytes": 154749
-        },
-        "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921",
-        "definitionRevision": "076da3c6b8a9f00387e871cb8c6351b3797f22e5ebb7ff0f4ae34fe0e9025bfb",
-        "definitionGeneration": "44cd0168-52ac-4af6-871c-461fb8c01993"
       }
     },
     "chatgpt-voice": {
@@ -1215,50 +1192,6 @@
       "evidenceCommit": "065ecc69226b370de1350c98b86a0d0d27e16acc",
       "evidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/065ecc69226b370de1350c98b86a0d0d27e16acc/candidates/86e5a509-f457-468a-835d-f70f5a729cdf/readback.json"
     },
-    "e63f1430-f845-4f6b-89a2-74ce573fdf55": {
-      "id": "e63f1430-f845-4f6b-89a2-74ce573fdf55",
-      "logicalId": "china-ip",
-      "definition": {
-        "id": "china-ip",
-        "source": "china-operator-ip",
-        "stablePath": "stable/china-ip",
-        "artifact": "ips"
-      },
-      "sourceInput": {
-        "repository": "gaoyifan/china-operator-ip",
-        "version": "git-branch",
-        "branch": "ip-lists",
-        "input": {
-          "format": "cidr-text",
-          "path": "china46.txt"
-        }
-      },
-      "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921",
-      "definitionGeneration": "44cd0168-52ac-4af6-871c-461fb8c01993",
-      "source": {
-        "kind": "github-commit",
-        "repository": "gaoyifan/china-operator-ip",
-        "branch": "ip-lists",
-        "commit": "a1214434b6211eca49508ef42989daaa83fa5436",
-        "file": {
-          "path": "china46.txt",
-          "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/a1214434b6211eca49508ef42989daaa83fa5436/china46.txt"
-        },
-        "inputSha256": "056a9a7d26c1434c4cabf5248535d8999f0564e7f16f75553fddcecdad9942c5",
-        "inputBytes": 154749
-      },
-      "buildId": "7f21fca61052f1f1eabc9455eb5e0830551b6743d21a1c6893b842c5da6b6a13",
-      "status": "verified",
-      "operation": "sync",
-      "controlRevision": "6973060a-eb46-4b97-94cb-54f030df9d88",
-      "filesCommit": "49100e27f5badf3b2b7ac14a5bd159eda8e8f6de",
-      "metadataCommit": "2dd2dc442e25959204909e07c6b4a6c9b144837d",
-      "manifestUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/2dd2dc442e25959204909e07c6b4a6c9b144837d/candidates/e63f1430-f845-4f6b-89a2-74ce573fdf55/manifest.json",
-      "publishedAt": "2026-11-23T13:50:59.673Z",
-      "versionId": "2026-11-23T13:50:59.673Z~e63f1430",
-      "evidenceCommit": "5896807f28fdb0c6fbc4135342ee8b9bf2cfc9fc",
-      "evidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/5896807f28fdb0c6fbc4135342ee8b9bf2cfc9fc/candidates/e63f1430-f845-4f6b-89a2-74ce573fdf55/readback.json"
-    },
     "522140d8-9669-45f8-ac55-c9db4a28d232": {
       "id": "522140d8-9669-45f8-ac55-c9db4a28d232",
       "logicalId": "chatgpt-voice",
@@ -1482,47 +1415,6 @@
       "evidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/1e2996461008488320b2400172b6b1d9182ed1b0/candidates/3a75a32d-84c2-42d7-8b32-a95dc7cba1af/readback.json"
     }
   },
-  "writeId": "c1861b78-abc6-442a-b5d2-a0e8b65a5e30",
-  "pendingDelivery": {
-    "id": "3766269c-0654-4736-87cb-a3c903b4eee8",
-    "kind": "delete",
-    "logicalId": "china-ip",
-    "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
-    "stableHead": "7f6cfcc3c39cdc594d33b8b7c75302e221e191de",
-    "afterRule": {
-      "definition": {
-        "id": "china-ip",
-        "source": "china-operator-ip",
-        "stablePath": "stable/china-ip",
-        "artifact": "ips"
-      },
-      "source": {
-        "repository": "gaoyifan/china-operator-ip",
-        "version": "git-branch",
-        "branch": "ip-lists",
-        "input": {
-          "format": "cidr-text",
-          "path": "china46.txt"
-        }
-      },
-      "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921",
-      "definitionRevision": "076da3c6b8a9f00387e871cb8c6351b3797f22e5ebb7ff0f4ae34fe0e9025bfb",
-      "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
-      "generation": "44cd0168-52ac-4af6-871c-461fb8c01993",
-      "lifecycle": "deleted",
-      "control": {
-        "mode": "auto",
-        "revision": "d867cd61-aaac-4447-b8db-269e24354c2d",
-        "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921"
-      }
-    },
-    "changes": {
-      "stable/china-ip/_delivery/ips.json": null,
-      "stable/china-ip/ips.json": null,
-      "stable/china-ip/ips.srs": null
-    },
-    "removeCandidates": [
-      "e63f1430-f845-4f6b-89a2-74ce573fdf55"
-    ]
-  }
+  "writeId": "8a208c11-e15d-4443-b1e9-2d20726928c5",
+  "deletedHistoryPending": true
 }
