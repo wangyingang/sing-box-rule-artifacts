@@ -1413,8 +1413,40 @@
       "versionId": "2026-11-27T19:40:16.497Z~3a75a32d",
       "evidenceCommit": "1e2996461008488320b2400172b6b1d9182ed1b0",
       "evidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/1e2996461008488320b2400172b6b1d9182ed1b0/candidates/3a75a32d-84c2-42d7-8b32-a95dc7cba1af/readback.json"
+    },
+    "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb": {
+      "id": "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb",
+      "logicalId": "openai",
+      "definition": {
+        "id": "openai",
+        "source": "dlc",
+        "stablePath": "stable/openai",
+        "artifact": "domains",
+        "list": "openai"
+      },
+      "sourceInput": {
+        "version": "url",
+        "input": {
+          "format": "v2fly-dlc-yaml",
+          "url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml",
+          "sha256Url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml.sha256sum"
+        }
+      },
+      "inputBindingRevision": "7295acebe111a218b19ac499a6af4d2261167b6ef831ba05a2e5ac17d4899437",
+      "definitionGeneration": "40c7e9d8-9a50-4732-bc58-c1f76422b12f",
+      "source": {
+        "kind": "fixed-url",
+        "url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml",
+        "inputSha256": "dd9ddaa114767bf23fb9f27c8ff280107562522d9e4f6df301a6646a744045d3",
+        "inputBytes": 3770698,
+        "checksumSha256": "67fc3cf5e67d5d2769d552fc5ab0e2c3bc2665f217cf3e05ef0ee7134a44e662"
+      },
+      "buildId": "dcb9d8c6a5e01a39b455d6e25296e4ed8c98a89b0fa759168e2d13c568c569cc",
+      "status": "building",
+      "operation": "sync",
+      "controlRevision": "abf3c6bd-0ace-4c8e-8630-57240f0edafa"
     }
   },
-  "writeId": "8a208c11-e15d-4443-b1e9-2d20726928c5",
+  "writeId": "5aa2e265-983a-4d1b-b2a1-520f64d331b6",
   "deletedHistoryPending": true
 }
