@@ -1486,11 +1486,11 @@
         "inputBytes": 154229
       },
       "buildId": "afc13913d0dcec7fd3c092b76a0677b8f8f73dff375e56da70e657c7af7ab9e2",
-      "status": "building",
+      "status": "publishing",
       "operation": "sync",
       "controlRevision": "9244fb68-6f03-4f7f-b9ad-37b7aabe3cf6"
     }
   },
-  "writeId": "c531751f-7569-4398-9f1b-91c9c868e1ea",
+  "writeId": "3fbd64ca-3e83-48aa-bc17-4654385ca82d",
   "deletedHistoryPending": true
 }
