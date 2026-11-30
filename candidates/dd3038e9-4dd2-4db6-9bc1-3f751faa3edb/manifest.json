@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 3,
+  "id": "openai",
+  "revision": "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb",
+  "targetVersion": "1.14.4",
+  "sourceFormatVersion": 4,
+  "artifacts": [
+    {
+      "id": "openai@dd3038e9-4dd2-4db6-9bc1-3f751faa3edb:domains.json",
+      "format": "source",
+      "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/53e8c4753b62d55c039bfb22553ce5eb8ec5a117/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/domains.json",
+      "sha256": "a70096077d78af43df6f56dbad775c27e8b0be7c92a81e36baaf8229b04de5d5",
+      "byteLength": 1036,
+      "termCount": 25,
+      "requiredCapabilities": []
+    },
+    {
+      "id": "openai@dd3038e9-4dd2-4db6-9bc1-3f751faa3edb:domains.srs",
+      "format": "binary",
+      "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/53e8c4753b62d55c039bfb22553ce5eb8ec5a117/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/domains.srs",
+      "sha256": "481b2b2c45202ef9b4b2ac0ef3e4e371296d0aa4cb1f245c450ecd1edde9b5d7",
+      "byteLength": 485,
+      "requiredCapabilities": []
+    }
+  ]
+}

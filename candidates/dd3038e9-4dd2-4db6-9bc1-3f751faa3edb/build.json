@@ -1,0 +1,103 @@
+{
+  "id": "openai",
+  "definition": {
+    "id": "openai",
+    "source": "dlc",
+    "stablePath": "stable/openai",
+    "artifact": "domains",
+    "list": "openai"
+  },
+  "target": {
+    "repository": "wangyingang/sing-box-rule-artifacts",
+    "branch": "main"
+  },
+  "buildId": "dcb9d8c6a5e01a39b455d6e25296e4ed8c98a89b0fa759168e2d13c568c569cc",
+  "candidateId": "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb",
+  "operation": "sync",
+  "contracts": {
+    "artifactManifest": 3,
+    "sourceFormat": 4,
+    "buildRecord": 3
+  },
+  "source": {
+    "kind": "fixed-url",
+    "url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml",
+    "inputSha256": "dd9ddaa114767bf23fb9f27c8ff280107562522d9e4f6df301a6646a744045d3",
+    "inputBytes": 3770698,
+    "checksumSha256": "67fc3cf5e67d5d2769d552fc5ab0e2c3bc2665f217cf3e05ef0ee7134a44e662"
+  },
+  "tools": {
+    "pipeline": "0.1.0",
+    "implementationSha256": "94a63889a8ce21171b6e4387bf6462413f01f5c82c00615b0bce9eb0a44bc492",
+    "conversionPolicy": "v2fly-dlc-yaml-v1",
+    "node": "26.13.0",
+    "yaml": "2.9.1",
+    "sourceFormat": 4
+  },
+  "nativeBuildId": "04b2e041efa0173a38f0243909d3afcdde14bf12bbb5dc5e410ab1a4e37b7d84",
+  "status": "built-validated",
+  "tool": {
+    "path": "/Users/wangyg/.sbvm/versions/v1.14.4/sing-box-1.14.4-darwin-arm64/sing-box",
+    "version": "1.14.4",
+    "identity": "sing-box version 1.14.4\n\nEnvironment: go1.26.10 darwin/arm64\nTags: with_gvisor,with_quic,with_dhcp,with_wireguard,with_utls,with_acme,with_clash_api,with_tailscale,with_ccm,with_ocm,with_cloudflared,with_naive_outbound,with_usbip,with_openvpn,with_openconnect,badlinkname,tfogo_checklinkname0\nRevision: c005f35300ce76427dc285481ec5695f5b179cd2\nCGO: enabled",
+    "sha256": "6546126c1759683fe85798da92409215d53c50e0f2b346b4f74a61babc8dbec2"
+  },
+  "validation": {
+    "status": "passed",
+    "policy": "native-compile-load-v1",
+    "steps": [
+      {
+        "args": [
+          "rule-set",
+          "compile",
+          "domains.json",
+          "-o",
+          "domains.srs"
+        ],
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "rule-set",
+          "match",
+          "domains.json",
+          "native-validation.invalid",
+          "--format",
+          "source"
+        ],
+        "stdout": "",
+        "stderr": ""
+      },
+      {
+        "args": [
+          "rule-set",
+          "match",
+          "domains.srs",
+          "native-validation.invalid",
+          "--format",
+          "binary"
+        ],
+        "stdout": "",
+        "stderr": ""
+      }
+    ]
+  },
+  "artifacts": [
+    {
+      "file": "domains.json",
+      "sha256": "a70096077d78af43df6f56dbad775c27e8b0be7c92a81e36baaf8229b04de5d5",
+      "bytes": 1036,
+      "requiredCapabilities": [],
+      "format": "source",
+      "termCount": 25
+    },
+    {
+      "file": "domains.srs",
+      "sha256": "481b2b2c45202ef9b4b2ac0ef3e4e371296d0aa4cb1f245c450ecd1edde9b5d7",
+      "bytes": 485,
+      "requiredCapabilities": [],
+      "format": "binary"
+    }
+  ]
+}
