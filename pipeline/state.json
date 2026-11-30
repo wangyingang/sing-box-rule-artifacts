@@ -1482,5 +1482,47 @@
       "evidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/1e2996461008488320b2400172b6b1d9182ed1b0/candidates/3a75a32d-84c2-42d7-8b32-a95dc7cba1af/readback.json"
     }
   },
-  "writeId": "28acdc68-e141-4e16-b14c-474ab1e3a3c7"
+  "writeId": "c1861b78-abc6-442a-b5d2-a0e8b65a5e30",
+  "pendingDelivery": {
+    "id": "3766269c-0654-4736-87cb-a3c903b4eee8",
+    "kind": "delete",
+    "logicalId": "china-ip",
+    "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
+    "stableHead": "7f6cfcc3c39cdc594d33b8b7c75302e221e191de",
+    "afterRule": {
+      "definition": {
+        "id": "china-ip",
+        "source": "china-operator-ip",
+        "stablePath": "stable/china-ip",
+        "artifact": "ips"
+      },
+      "source": {
+        "repository": "gaoyifan/china-operator-ip",
+        "version": "git-branch",
+        "branch": "ip-lists",
+        "input": {
+          "format": "cidr-text",
+          "path": "china46.txt"
+        }
+      },
+      "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921",
+      "definitionRevision": "076da3c6b8a9f00387e871cb8c6351b3797f22e5ebb7ff0f4ae34fe0e9025bfb",
+      "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
+      "generation": "44cd0168-52ac-4af6-871c-461fb8c01993",
+      "lifecycle": "deleted",
+      "control": {
+        "mode": "auto",
+        "revision": "d867cd61-aaac-4447-b8db-269e24354c2d",
+        "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921"
+      }
+    },
+    "changes": {
+      "stable/china-ip/_delivery/ips.json": null,
+      "stable/china-ip/ips.json": null,
+      "stable/china-ip/ips.srs": null
+    },
+    "removeCandidates": [
+      "e63f1430-f845-4f6b-89a2-74ce573fdf55"
+    ]
+  }
 }
