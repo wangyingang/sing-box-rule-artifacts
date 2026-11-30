@@ -1486,16 +1486,120 @@
         "inputBytes": 154229
       },
       "buildId": "afc13913d0dcec7fd3c092b76a0677b8f8f73dff375e56da70e657c7af7ab9e2",
-      "status": "publishing",
+      "status": "verified",
       "operation": "sync",
       "controlRevision": "9244fb68-6f03-4f7f-b9ad-37b7aabe3cf6",
       "filesCommit": "0b2f2c2974f685be131c5c3e02ba183b61fb01ad",
       "metadataCommit": "a630ba31c0d42121f013628f1faaa2c942e2465c",
       "manifestUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/a630ba31c0d42121f013628f1faaa2c942e2465c/candidates/b2a35c0a-398a-4274-bef6-24b7897b4c23/manifest.json",
       "publishedAt": "2026-11-30T12:15:14.631Z",
-      "versionId": "2026-11-30T12:15:14.631Z~b2a35c0a"
+      "versionId": "2026-11-30T12:15:14.631Z~b2a35c0a",
+      "evidenceCommit": "88eeed6f59c066b156743133cfe72b04d4a66208",
+      "evidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/88eeed6f59c066b156743133cfe72b04d4a66208/candidates/b2a35c0a-398a-4274-bef6-24b7897b4c23/readback.json"
     }
   },
-  "writeId": "609f3be7-6bcb-4c84-bdab-67f0f0d6e38e",
-  "deletedHistoryPending": true
+  "writeId": "f6f1e121-0d46-4932-a0ae-661095a450ad",
+  "deletedHistoryPending": true,
+  "pendingDelivery": {
+    "id": "b74ba4f3-4c05-4908-ab93-b5b5596e5e00",
+    "kind": "sync",
+    "logicalId": "china-ips",
+    "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
+    "stableHead": "e0e970f6f3ebc9e12c87eb0bc1d3d12c9eb1da22",
+    "afterRule": {
+      "definition": {
+        "id": "china-ips",
+        "source": "china-operator-ip",
+        "stablePath": "stable/china-ips",
+        "artifact": "ips"
+      },
+      "source": {
+        "repository": "gaoyifan/china-operator-ip",
+        "version": "git-branch",
+        "branch": "ip-lists",
+        "input": {
+          "format": "cidr-text",
+          "path": "china46.txt"
+        }
+      },
+      "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921",
+      "definitionRevision": "ff6ec9629ffb90c6651cde874f638091f740c6520a80bf14c0b2b9ac19e6c555",
+      "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
+      "generation": "b6bce284-b1bb-4336-9a79-2a4e498692ef",
+      "lifecycle": "present",
+      "control": {
+        "mode": "auto",
+        "revision": "9244fb68-6f03-4f7f-b9ad-37b7aabe3cf6",
+        "inputBindingRevision": "37b3ef7b3020b81377160b05266bf27952846b831bc83c150a856ccceacde921"
+      }
+    },
+    "record": {
+      "schemaVersion": 2,
+      "id": "b74ba4f3-4c05-4908-ab93-b5b5596e5e00",
+      "logicalId": "china-ips",
+      "candidateId": "b2a35c0a-398a-4274-bef6-24b7897b4c23",
+      "versionId": "2026-11-30T12:15:14.631Z~b2a35c0a",
+      "publishedAt": "2026-11-30T12:15:14.631Z",
+      "candidateEvidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/88eeed6f59c066b156743133cfe72b04d4a66208/candidates/b2a35c0a-398a-4274-bef6-24b7897b4c23/readback.json",
+      "source": {
+        "kind": "github-commit",
+        "repository": "gaoyifan/china-operator-ip",
+        "branch": "ip-lists",
+        "commit": "af583ecc626d2e5c3e763247677320314e8717ff",
+        "file": {
+          "path": "china46.txt",
+          "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/af583ecc626d2e5c3e763247677320314e8717ff/china46.txt"
+        },
+        "inputSha256": "312b22092157c29852b8fff7eeb46f4305368118b963910f0d491b53467590d7",
+        "inputBytes": 154229
+      },
+      "subscription": {
+        "schemaVersion": 3,
+        "systemRuleSetId": "china-ips",
+        "targetVersion": "1.14.4",
+        "sourceFormatVersion": 4,
+        "formats": {
+          "source": {
+            "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/main/stable/china-ips/ips.json"
+          },
+          "binary": {
+            "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/main/stable/china-ips/ips.srs"
+          }
+        }
+      },
+      "files": {
+        "stable/china-ips/ips.json": {
+          "sha256": "f8c9c7d252e9aa60ed476250f6e2dc31ce36e80d0df8367a3703be716b36ddf4",
+          "byteLength": 260674
+        },
+        "stable/china-ips/ips.srs": {
+          "sha256": "cbddc9bfce383d62e78112061c3a9dbda062d529e1a89a2729f1c593ccfe6a17",
+          "byteLength": 36514
+        }
+      }
+    },
+    "changes": {
+      "stable/china-ips/ips.json": {
+        "sha256": "f8c9c7d252e9aa60ed476250f6e2dc31ce36e80d0df8367a3703be716b36ddf4",
+        "byteLength": 260674
+      },
+      "stable/china-ips/ips.srs": {
+        "sha256": "cbddc9bfce383d62e78112061c3a9dbda062d529e1a89a2729f1c593ccfe6a17",
+        "byteLength": 36514
+      },
+      "stable/china-ips/_delivery/ips.json": {
+        "sha256": "6f62d1fe272dd242e1c5aeab8cd802ac9265d444bc113ed7014a8bbafcb86dfe",
+        "byteLength": 1706
+      }
+    },
+    "removeCandidates": [],
+    "qualifiedCandidate": {
+      "toolSha256": "6546126c1759683fe85798da92409215d53c50e0f2b346b4f74a61babc8dbec2",
+      "buildToolsSha256": "c43d04259ce1f9a773b45ba8097cae4bff2e1283a023795ab638e918b768eded",
+      "validationPolicy": "native-compile-load-v1",
+      "nativeBuildId": "8196f20ea35f19d575d1fd774d2ff194f8e9d6e09d5828e1c1269345d7681e14",
+      "candidateId": "b2a35c0a-398a-4274-bef6-24b7897b4c23",
+      "buildId": "afc13913d0dcec7fd3c092b76a0677b8f8f73dff375e56da70e657c7af7ab9e2"
+    }
+  }
 }
