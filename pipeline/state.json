@@ -1442,16 +1442,133 @@
         "checksumSha256": "67fc3cf5e67d5d2769d552fc5ab0e2c3bc2665f217cf3e05ef0ee7134a44e662"
       },
       "buildId": "dcb9d8c6a5e01a39b455d6e25296e4ed8c98a89b0fa759168e2d13c568c569cc",
-      "status": "publishing",
+      "status": "verified",
       "operation": "sync",
       "controlRevision": "abf3c6bd-0ace-4c8e-8630-57240f0edafa",
       "filesCommit": "53e8c4753b62d55c039bfb22553ce5eb8ec5a117",
       "metadataCommit": "c43d4233f2e1e2b0aca075d1cb970d63731b352c",
       "manifestUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/c43d4233f2e1e2b0aca075d1cb970d63731b352c/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/manifest.json",
       "publishedAt": "2026-11-30T12:08:47.243Z",
-      "versionId": "2026-11-30T12:08:47.243Z~dd3038e9"
+      "versionId": "2026-11-30T12:08:47.243Z~dd3038e9",
+      "evidenceCommit": "82185bd4aa8ef5bbd81cc6e6c62b52ef0f7d4282",
+      "evidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/82185bd4aa8ef5bbd81cc6e6c62b52ef0f7d4282/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/readback.json"
     }
   },
-  "writeId": "c6822949-a0a8-40f3-959a-f3a5cbfb6352",
-  "deletedHistoryPending": true
+  "writeId": "4f7b8173-3fa0-4d3a-a5b7-599a357f4723",
+  "deletedHistoryPending": true,
+  "pendingDelivery": {
+    "id": "8f056ed1-8c34-4dc9-be2b-c4fa60ff137b",
+    "kind": "sync",
+    "logicalId": "openai",
+    "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
+    "stableHead": "4fdd829e55f1e7b3d53d01a6b8b114114938d14d",
+    "afterRule": {
+      "definition": {
+        "id": "openai",
+        "source": "dlc",
+        "stablePath": "stable/openai",
+        "artifact": "domains",
+        "list": "openai"
+      },
+      "source": {
+        "version": "url",
+        "input": {
+          "format": "v2fly-dlc-yaml",
+          "url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml",
+          "sha256Url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml.sha256sum"
+        }
+      },
+      "inputBindingRevision": "7295acebe111a218b19ac499a6af4d2261167b6ef831ba05a2e5ac17d4899437",
+      "definitionRevision": "b83233b627547e94abc1594e1906668112585084c490a9a76ba9fac11fd35e7f",
+      "configurationRevision": "0909a6dc76f51af24c1537bfa6950c087a993f5a",
+      "generation": "40c7e9d8-9a50-4732-bc58-c1f76422b12f",
+      "lifecycle": "present",
+      "control": {
+        "mode": "auto",
+        "revision": "abf3c6bd-0ace-4c8e-8630-57240f0edafa",
+        "inputBindingRevision": "7295acebe111a218b19ac499a6af4d2261167b6ef831ba05a2e5ac17d4899437"
+      },
+      "successfulInput": {
+        "toolSha256": "1264361b5f8868c8768f7555d3e77e20118bf503c41ac08bb290a0d99056aa3a",
+        "buildToolsSha256": "9bf47cc3e89d30dd157637b4783232e7688778a42b7ce797440a16ae9e91c322",
+        "validationPolicy": "native-compile-load-v1",
+        "nativeBuildId": "b22450c957a62592e28d875f0d4465694373cce5aa7dad19ad48752261c2550f",
+        "candidateId": "b92b79b4-1870-405f-8fe7-5c1334331858",
+        "buildId": "ec7d9b621ffa1741450f868dfc82a2897386fbaf5b2736fa8a52ec65e7486596",
+        "source": {
+          "kind": "fixed-url",
+          "url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml",
+          "inputSha256": "46ba690e610e3998641df6e499bec8da0a47476d2034de9d4c62e0ea75aaee92",
+          "inputBytes": 3764294,
+          "checksumSha256": "248dc2deab72cfd5c59de34b52e9cb2951043f7ca1c323a5952406f0f68cef67"
+        },
+        "inputBindingRevision": "7295acebe111a218b19ac499a6af4d2261167b6ef831ba05a2e5ac17d4899437",
+        "definitionRevision": "b83233b627547e94abc1594e1906668112585084c490a9a76ba9fac11fd35e7f",
+        "definitionGeneration": "40c7e9d8-9a50-4732-bc58-c1f76422b12f"
+      }
+    },
+    "record": {
+      "schemaVersion": 2,
+      "id": "8f056ed1-8c34-4dc9-be2b-c4fa60ff137b",
+      "logicalId": "openai",
+      "candidateId": "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb",
+      "versionId": "2026-11-30T12:08:47.243Z~dd3038e9",
+      "publishedAt": "2026-11-30T12:08:47.243Z",
+      "candidateEvidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/82185bd4aa8ef5bbd81cc6e6c62b52ef0f7d4282/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/readback.json",
+      "source": {
+        "kind": "fixed-url",
+        "url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml",
+        "inputSha256": "dd9ddaa114767bf23fb9f27c8ff280107562522d9e4f6df301a6646a744045d3",
+        "inputBytes": 3770698,
+        "checksumSha256": "67fc3cf5e67d5d2769d552fc5ab0e2c3bc2665f217cf3e05ef0ee7134a44e662"
+      },
+      "subscription": {
+        "schemaVersion": 3,
+        "systemRuleSetId": "openai",
+        "targetVersion": "1.14.4",
+        "sourceFormatVersion": 4,
+        "formats": {
+          "source": {
+            "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/main/stable/openai/domains.json"
+          },
+          "binary": {
+            "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/main/stable/openai/domains.srs"
+          }
+        }
+      },
+      "files": {
+        "stable/openai/domains.json": {
+          "sha256": "a70096077d78af43df6f56dbad775c27e8b0be7c92a81e36baaf8229b04de5d5",
+          "byteLength": 1036
+        },
+        "stable/openai/domains.srs": {
+          "sha256": "481b2b2c45202ef9b4b2ac0ef3e4e371296d0aa4cb1f245c450ecd1edde9b5d7",
+          "byteLength": 485
+        }
+      }
+    },
+    "changes": {
+      "stable/openai/domains.json": {
+        "sha256": "a70096077d78af43df6f56dbad775c27e8b0be7c92a81e36baaf8229b04de5d5",
+        "byteLength": 1036
+      },
+      "stable/openai/domains.srs": {
+        "sha256": "481b2b2c45202ef9b4b2ac0ef3e4e371296d0aa4cb1f245c450ecd1edde9b5d7",
+        "byteLength": 485
+      },
+      "stable/openai/_delivery/domains.json": {
+        "sha256": "873562bebe943ffc199226b84c49579f6bbe9ecb4b73444d77f0df6242389baa",
+        "byteLength": 1580
+      }
+    },
+    "removeCandidates": [],
+    "qualifiedCandidate": {
+      "toolSha256": "6546126c1759683fe85798da92409215d53c50e0f2b346b4f74a61babc8dbec2",
+      "buildToolsSha256": "c3afb167129bde1678e5ceab425874fc607e651f778915620386407f65ffba58",
+      "validationPolicy": "native-compile-load-v1",
+      "nativeBuildId": "04b2e041efa0173a38f0243909d3afcdde14bf12bbb5dc5e410ab1a4e37b7d84",
+      "candidateId": "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb",
+      "buildId": "dcb9d8c6a5e01a39b455d6e25296e4ed8c98a89b0fa759168e2d13c568c569cc"
+    }
+  }
 }
