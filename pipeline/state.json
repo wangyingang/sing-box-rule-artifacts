@@ -1488,9 +1488,10 @@
       "buildId": "afc13913d0dcec7fd3c092b76a0677b8f8f73dff375e56da70e657c7af7ab9e2",
       "status": "publishing",
       "operation": "sync",
-      "controlRevision": "9244fb68-6f03-4f7f-b9ad-37b7aabe3cf6"
+      "controlRevision": "9244fb68-6f03-4f7f-b9ad-37b7aabe3cf6",
+      "filesCommit": "0b2f2c2974f685be131c5c3e02ba183b61fb01ad"
     }
   },
-  "writeId": "3fbd64ca-3e83-48aa-bc17-4654385ca82d",
+  "writeId": "875708c5-79a4-4c93-9209-17b0f51e4624",
   "deletedHistoryPending": true
 }

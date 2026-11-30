@@ -1,0 +1,12 @@
+{
+  "kind": "github-commit",
+  "repository": "gaoyifan/china-operator-ip",
+  "branch": "ip-lists",
+  "commit": "af583ecc626d2e5c3e763247677320314e8717ff",
+  "file": {
+    "path": "china46.txt",
+    "url": "https://raw.githubusercontent.com/gaoyifan/china-operator-ip/af583ecc626d2e5c3e763247677320314e8717ff/china46.txt"
+  },
+  "inputSha256": "312b22092157c29852b8fff7eeb46f4305368118b963910f0d491b53467590d7",
+  "inputBytes": 154229
+}
