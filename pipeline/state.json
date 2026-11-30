@@ -1445,9 +1445,13 @@
       "status": "publishing",
       "operation": "sync",
       "controlRevision": "abf3c6bd-0ace-4c8e-8630-57240f0edafa",
-      "filesCommit": "53e8c4753b62d55c039bfb22553ce5eb8ec5a117"
+      "filesCommit": "53e8c4753b62d55c039bfb22553ce5eb8ec5a117",
+      "metadataCommit": "c43d4233f2e1e2b0aca075d1cb970d63731b352c",
+      "manifestUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/c43d4233f2e1e2b0aca075d1cb970d63731b352c/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/manifest.json",
+      "publishedAt": "2026-11-30T12:08:47.243Z",
+      "versionId": "2026-11-30T12:08:47.243Z~dd3038e9"
     }
   },
-  "writeId": "af80a1e9-9b73-4ea1-9319-44d2918bd068",
+  "writeId": "c6822949-a0a8-40f3-959a-f3a5cbfb6352",
   "deletedHistoryPending": true
 }

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 3,
+  "candidateId": "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb",
+  "status": "remote-verified",
+  "publishedAt": "2026-11-30T12:08:47.243Z",
+  "versionId": "2026-11-30T12:08:47.243Z~dd3038e9",
+  "filesCommit": "53e8c4753b62d55c039bfb22553ce5eb8ec5a117",
+  "metadataCommit": "c43d4233f2e1e2b0aca075d1cb970d63731b352c",
+  "buildId": "dcb9d8c6a5e01a39b455d6e25296e4ed8c98a89b0fa759168e2d13c568c569cc",
+  "readback": [
+    {
+      "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/53e8c4753b62d55c039bfb22553ce5eb8ec5a117/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/domains.json",
+      "sha256": "a70096077d78af43df6f56dbad775c27e8b0be7c92a81e36baaf8229b04de5d5",
+      "byteLength": 1036,
+      "exactBytes": true
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/53e8c4753b62d55c039bfb22553ce5eb8ec5a117/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/domains.srs",
+      "sha256": "481b2b2c45202ef9b4b2ac0ef3e4e371296d0aa4cb1f245c450ecd1edde9b5d7",
+      "byteLength": 485,
+      "exactBytes": true
+    }
+  ]
+}
