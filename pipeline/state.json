@@ -1442,11 +1442,11 @@
         "checksumSha256": "67fc3cf5e67d5d2769d552fc5ab0e2c3bc2665f217cf3e05ef0ee7134a44e662"
       },
       "buildId": "dcb9d8c6a5e01a39b455d6e25296e4ed8c98a89b0fa759168e2d13c568c569cc",
-      "status": "building",
+      "status": "publishing",
       "operation": "sync",
       "controlRevision": "abf3c6bd-0ace-4c8e-8630-57240f0edafa"
     }
   },
-  "writeId": "5aa2e265-983a-4d1b-b2a1-520f64d331b6",
+  "writeId": "3f3b3099-c19f-4d54-b430-caf8acaaffa8",
   "deletedHistoryPending": true
 }
