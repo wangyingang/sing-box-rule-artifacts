@@ -1,17 +1,17 @@
 {
   "schemaVersion": 2,
-  "id": "621478a9-74c7-4341-b055-68ac90c4de30",
+  "id": "8f056ed1-8c34-4dc9-be2b-c4fa60ff137b",
   "logicalId": "openai",
-  "candidateId": "b92b79b4-1870-405f-8fe7-5c1334331858",
-  "versionId": "2026-11-23T13:36:44.463Z~b92b79b4",
-  "publishedAt": "2026-11-23T13:36:44.463Z",
-  "candidateEvidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/6bf86e070b65ba73f09c93394c0a01c98f008b80/candidates/b92b79b4-1870-405f-8fe7-5c1334331858/readback.json",
+  "candidateId": "dd3038e9-4dd2-4db6-9bc1-3f751faa3edb",
+  "versionId": "2026-11-30T12:08:47.243Z~dd3038e9",
+  "publishedAt": "2026-11-30T12:08:47.243Z",
+  "candidateEvidenceUrl": "https://raw.githubusercontent.com/wangyingang/sing-box-rule-artifacts/82185bd4aa8ef5bbd81cc6e6c62b52ef0f7d4282/candidates/dd3038e9-4dd2-4db6-9bc1-3f751faa3edb/readback.json",
   "source": {
     "kind": "fixed-url",
     "url": "https://github.com/v2fly/domain-list-community/releases/latest/download/dlc.dat_plain.yml",
-    "inputSha256": "46ba690e610e3998641df6e499bec8da0a47476d2034de9d4c62e0ea75aaee92",
-    "inputBytes": 3764294,
-    "checksumSha256": "248dc2deab72cfd5c59de34b52e9cb2951043f7ca1c323a5952406f0f68cef67"
+    "inputSha256": "dd9ddaa114767bf23fb9f27c8ff280107562522d9e4f6df301a6646a744045d3",
+    "inputBytes": 3770698,
+    "checksumSha256": "67fc3cf5e67d5d2769d552fc5ab0e2c3bc2665f217cf3e05ef0ee7134a44e662"
   },
   "subscription": {
     "schemaVersion": 3,
